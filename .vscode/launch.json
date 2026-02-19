@@ -1,0 +1,33 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Backend",
+            "type": "node",
+            "request": "launch",
+            "runtimeExecutable": "C:\\Program Files\\nodejs\\node.exe",
+            "runtimeArgs": ["--watch", "server.js"],
+            "cwd": "${workspaceFolder}/backend",
+            "console": "integratedTerminal",
+            "env": {
+                "NODE_ENV": "development"
+            }
+        },
+        {
+            "name": "Run Frontend",
+            "type": "node",
+            "request": "launch",
+            "runtimeExecutable": "C:\\Program Files\\nodejs\\npx.cmd",
+            "runtimeArgs": ["vite"],
+            "cwd": "${workspaceFolder}/frontend",
+            "console": "integratedTerminal"
+        }
+    ],
+    "compounds": [
+        {
+            "name": "Run All",
+            "configurations": ["Run Backend", "Run Frontend"],
+            "stopAll": true
+        }
+    ]
+}
